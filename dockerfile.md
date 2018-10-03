@@ -1,3 +1,5 @@
+```javascript
+
 # use a node base image
 FROM registry.grangeinsurance.com:5000/grange_images/node:10.4.0-onbuild AS buildstep
 
